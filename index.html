@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Qingyuan Zeng - Academic homepage: machine learning, trustworthy AI, and AI for healthcare.">
+  <meta name="description" content="Qingyuan Zeng - Ph.D. student at HKUST(GZ), researching evolutionary algorithms and discrete optimization for healthcare and biomedical discovery.">
   <title>Qingyuan Zeng (曾清源) | Academic Homepage</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23224b8d'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-size='24' font-weight='700' fill='white'%3EQZ%3C/text%3E%3C/svg%3E">
   
@@ -281,6 +281,28 @@
       min-width: 0;
       display: grid;
       gap: 0;
+    }
+
+    .research-motto {
+      min-width: 0;
+      margin: 16px 0 8px;
+      padding: 6px 0 6px 22px;
+      border-left: 3px solid var(--teal);
+      color: #36434a;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 28px;
+      line-height: 1.45;
+    }
+
+    .research-motto p {
+      margin: 0;
+      overflow-wrap: break-word;
+    }
+
+    .research-motto .motto-challenge {
+      display: block;
+      color: var(--teal);
+      font-style: italic;
     }
 
     .section {
@@ -925,6 +947,11 @@
         margin-top: 0;
       }
 
+      .research-motto {
+        margin-top: 8px;
+        font-size: 26px;
+      }
+
       .paper-feature {
         grid-template-columns: 1fr;
         gap: 12px;
@@ -1014,6 +1041,11 @@
         min-width: 75px;
       }
 
+      .research-motto {
+        padding-left: 16px;
+        font-size: 22px;
+      }
+
       .news-list li {
         grid-template-columns: 1fr;
         gap: 4px;
@@ -1098,10 +1130,16 @@
     </aside>
 
     <div class="content">
+      <blockquote class="research-motto" aria-label="Research perspective">
+        <p>&ldquo;If biology is a discrete world,
+          <span class="motto-challenge">why are we still thinking continuously?&rdquo;</span>
+        </p>
+      </blockquote>
+
       <section class="section" id="about">
         <h2>About</h2>
         <p class="intro">I am a Ph.D. student at <span class="highlight">The Hong Kong University of Science and Technology (Guangzhou)</span>, working with Dr. Jintai Chen at the ML4H Lab.</p>
-        <p class="intro">My research focuses on <span class="highlight">trustworthy artificial intelligence</span>, <span class="highlight">machine learning</span>, and <span class="highlight">AI for healthcare</span>. I am particularly interested in adversarial robustness, fairness, interpretability, multimodal learning, and clinically grounded biomedical discovery.</p>
+        <p class="intro">My research focuses on <span class="highlight">evolutionary algorithms and discrete optimization for healthcare and biomedical discovery</span>. I am interested in searching vast combinatorial spaces to uncover solutions beyond the reach of gradient-based optimization.</p>
         <p class="intro">I received my M.Sc. in Artificial Intelligence from <span class="highlight">Xiamen University</span>, advised by Prof. Min Jiang, and my B.Sc. in Computer Science and Technology from <span class="highlight">Guangzhou University of Chinese Medicine</span>, advised by Prof. Wu Zhou.</p>
       </section>
 
