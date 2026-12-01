@@ -1146,6 +1146,7 @@
       <section class="section" id="news">
         <h2>News</h2>
         <ul class="news-list">
+          <li><span class="date">2026.12.01</span><span>📝 <em><a href="#reuse">REUSE</a></em> accepted to <strong>AAAI 2027</strong>.</span></li>
           <li><span class="date">2026.09.26</span><span>📝 Two papers submitted to <strong>ICLR 2027</strong> and under review.</span></li>
           <li><span class="date">2026.09</span><span>📝 <em>Adversarial Attacks Boosted by Gradient-Evolutionary Multiform Optimization</em> accepted to <strong>NeurIPS 2026</strong>.</span></li>
           <li><span class="date">2026.07.28</span><span>📝 Four papers submitted to <strong>AAAI 2027</strong>.</span></li>
@@ -1166,10 +1167,32 @@
         <h2>📝 Publications</h2>
         <p><small>(* corresponding author; † co-first author; highlights represent personal contributions)</small></p>
         <div class="summary-note">
-          <strong>Summary:</strong> 14 published or accepted papers, including one at NeurIPS 2026; 7 submissions under review at AAAI 2027 (4), ICLR 2027 (2), and CVPR 2027 (1).
+          <strong>Summary:</strong> 15 published or accepted papers, including REUSE at AAAI 2027 and one paper at NeurIPS 2026; 6 submissions under review at AAAI 2027 (3), ICLR 2027 (2), and CVPR 2027 (1).
         </div>
 
         <!-- Published and accepted, in CV order -->
+        <article class="paper-feature" id="reuse">
+          <div class="paper-image">
+            <span class="badge">AAAI 2027</span>
+            <img src="assets/papers/teasers/dual-target-molecules-neurips2026.png?v=20260704-img"
+                 onerror="this.style.display='none';this.parentElement.style.background='var(--blue-soft)'"
+                 alt="Method figure: Don't Retrain, Just Reuse">
+          </div>
+          <div>
+            <h3 class="paper-title">Don't Retrain, Just Reuse: Recovering Dual-Target Molecules from Single-Target Diffusion Models</h3>
+            <p class="authors"><strong>Qingyuan Zeng</strong>, Pengxiang Cai, Zixin Guan, Ziyang Chen, Anglin Liu, Xinyao Lai, Jintai Chen</p>
+            <p class="venue">Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI 2027). <strong>CCF-A.</strong></p>
+            <ul class="contrib">
+              <li>REUSE repurposes a pretrained single-target diffusion model to find candidate molecules for two targets without retraining the model or changing its denoising process.</li>
+              <li>In computational benchmarks, REUSE improved the Dual High Affinity rate by 21.1 percentage points over the strongest prior baseline while retaining drug-likeness and synthetic accessibility scores consistent with common feasibility criteria.</li>
+            </ul>
+            <div class="paper-actions">
+              <a href="https://arxiv.org/abs/2605.25681">arXiv</a>
+              <a href="https://arxiv.org/pdf/2605.25681v2"><i class="fas fa-file-pdf"></i>&nbsp;PDF</a>
+            </div>
+          </div>
+        </article>
+
         <article class="paper-feature">
           <div class="paper-image">
             <span class="badge">AAAI 2026</span>
@@ -1463,24 +1486,6 @@
             <p class="venue">Submitted to AAAI 2027. <span style="color:var(--red)">Under Review.</span></p>
             <ul class="contrib">
               <li>Proposes local integral frequency correction for improved physics simulation surrogates.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="paper-feature">
-          <div class="paper-image">
-            <span class="badge review">AAAI 2027</span>
-            <img src="assets/papers/teasers/dual-target-molecules-neurips2026.png?v=20260704-img"
-                 onerror="this.style.display='none';this.parentElement.style.background='var(--blue-soft)'"
-                 alt="Method figure: Don't Retrain, Just Reuse">
-          </div>
-          <div>
-            <h3 class="paper-title">Don't Retrain, Just Reuse: Recovering Dual-Target Molecules from Single-Target Diffusion Models</h3>
-            <p class="authors"><strong>Qingyuan Zeng</strong>, Pengxiang Cai, Zixin Guan, Ziyang Chen, Anglin Liu, Xinyao Lai, Jintai Chen</p>
-            <p class="venue">Submitted to AAAI 2027. <span style="color:var(--red)">Under Review.</span></p>
-            <ul class="contrib">
-              <li>Recovers dual-target molecules from existing single-target diffusion models without retraining.</li>
-              <li>Addresses practical constraints in multi-target drug discovery pipelines.</li>
             </ul>
           </div>
         </article>
